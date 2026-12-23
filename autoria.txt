@@ -2,3 +2,4 @@ Cazador de Servidores JuanShoop. Autor: JuanShoop (youtube.com/@JuanShoop).
 Huella del código fuente de cada versión, publicada el día que salió. El código original lo tiene su autor.
 
 23/12/2026  PC 1.1  Android 1.1  sha256 6a46c4df363e24d3e355354b7619ce07208e2ed6085d629faea7d0f0319c5d65
+23/12/2026  PC 1.2  Android 1.2  sha256 10d8eb753c64e6ec3b3984ebfe073ce317f381d80e4fff426d2ab8dbef876047
