@@ -6,3 +6,4 @@ Huella del código fuente de cada versión, publicada el día que salió. El có
 23/12/2026  PC 1.3  Android 1.3  sha256 5b3972af88b87c95069ebd4be010d350d9d0c2153ab9c59b329d930057656fa4
 24/12/2026  PC 1.4  Android 1.4  sha256 69c95e185e2b4998b7a18a95b8ed99c19085a020f898ca714ff64a220f01f3e1
 25/12/2026  PC 1.4  Android 1.5  sha256 3ad3ee2c7abd5a3dfd45a4e6cd981fde7c4963276665e6f1c64b9c678cacd9df
+29/12/2026  PC 1.5  Android 1.5  sha256 5f69fdbdef404543061eea32d1724709a7d454579c1d3c4761ff50a0637985df
